@@ -1,0 +1,809 @@
+# Nmap 7.993 scan initiated Fri Dec 18 09:22:12 2026 as: "C:\\Program Files (x86)\\Nmap\\nmap.exe" -n -Pn -sT -sV --version-light -T2 --max-rate 50 --max-retries 2 --host-timeout 90s -p 80,88,443,8000,8080,8443,8888,5985,5986 -oA C:\\kit\\Evidence\\nmap-20261218-092212 192.168.3.1-254
+Nmap scan report for 192.168.3.1
+Host is up (3.0s latency).
+Skipping host 192.168.3.1 due to host timeout
+Nmap scan report for 192.168.3.2
+Host is up (3.0s latency).
+Skipping host 192.168.3.2 due to host timeout
+Nmap scan report for 192.168.3.3
+Host is up (3.0s latency).
+Skipping host 192.168.3.3 due to host timeout
+Nmap scan report for 192.168.3.4
+Host is up (0.73s latency).
+Skipping host 192.168.3.4 due to host timeout
+Nmap scan report for 192.168.3.5
+Host is up (3.0s latency).
+Skipping host 192.168.3.5 due to host timeout
+Nmap scan report for 192.168.3.6
+Host is up (3.0s latency).
+Skipping host 192.168.3.6 due to host timeout
+Nmap scan report for 192.168.3.7
+Host is up (3.0s latency).
+Skipping host 192.168.3.7 due to host timeout
+Nmap scan report for 192.168.3.8
+Host is up (3.0s latency).
+Skipping host 192.168.3.8 due to host timeout
+Nmap scan report for 192.168.3.9
+Host is up (3.0s latency).
+Skipping host 192.168.3.9 due to host timeout
+Nmap scan report for 192.168.3.10
+Host is up (3.0s latency).
+Skipping host 192.168.3.10 due to host timeout
+Nmap scan report for 192.168.3.11
+Host is up (3.0s latency).
+Skipping host 192.168.3.11 due to host timeout
+Nmap scan report for 192.168.3.12
+Host is up (3.0s latency).
+Skipping host 192.168.3.12 due to host timeout
+Nmap scan report for 192.168.3.13
+Host is up (3.0s latency).
+Skipping host 192.168.3.13 due to host timeout
+Nmap scan report for 192.168.3.14
+Host is up (3.0s latency).
+Skipping host 192.168.3.14 due to host timeout
+Nmap scan report for 192.168.3.15
+Host is up (3.0s latency).
+Skipping host 192.168.3.15 due to host timeout
+Nmap scan report for 192.168.3.16
+Host is up (3.0s latency).
+Skipping host 192.168.3.16 due to host timeout
+Nmap scan report for 192.168.3.17
+Host is up (3.0s latency).
+Skipping host 192.168.3.17 due to host timeout
+Nmap scan report for 192.168.3.18
+Host is up (3.0s latency).
+Skipping host 192.168.3.18 due to host timeout
+Nmap scan report for 192.168.3.19
+Host is up (3.0s latency).
+Skipping host 192.168.3.19 due to host timeout
+Nmap scan report for 192.168.3.20
+Host is up (3.0s latency).
+Skipping host 192.168.3.20 due to host timeout
+Nmap scan report for 192.168.3.21
+Host is up (3.0s latency).
+Skipping host 192.168.3.21 due to host timeout
+Nmap scan report for 192.168.3.22
+Host is up (3.0s latency).
+Skipping host 192.168.3.22 due to host timeout
+Nmap scan report for 192.168.3.23
+Host is up (3.0s latency).
+Skipping host 192.168.3.23 due to host timeout
+Nmap scan report for 192.168.3.24
+Host is up (3.0s latency).
+Skipping host 192.168.3.24 due to host timeout
+Nmap scan report for 192.168.3.25
+Host is up (3.0s latency).
+Skipping host 192.168.3.25 due to host timeout
+Nmap scan report for 192.168.3.26
+Host is up (3.0s latency).
+Skipping host 192.168.3.26 due to host timeout
+Nmap scan report for 192.168.3.27
+Host is up (3.0s latency).
+Skipping host 192.168.3.27 due to host timeout
+Nmap scan report for 192.168.3.28
+Host is up (3.0s latency).
+Skipping host 192.168.3.28 due to host timeout
+Nmap scan report for 192.168.3.29
+Host is up (0.00s latency).
+Skipping host 192.168.3.29 due to host timeout
+Nmap scan report for 192.168.3.30
+Host is up (3.0s latency).
+Skipping host 192.168.3.30 due to host timeout
+Nmap scan report for 192.168.3.31
+Host is up (3.0s latency).
+Skipping host 192.168.3.31 due to host timeout
+Nmap scan report for 192.168.3.32
+Host is up (3.0s latency).
+Skipping host 192.168.3.32 due to host timeout
+Nmap scan report for 192.168.3.33
+Host is up (3.0s latency).
+Skipping host 192.168.3.33 due to host timeout
+Nmap scan report for 192.168.3.34
+Host is up (3.0s latency).
+Skipping host 192.168.3.34 due to host timeout
+Nmap scan report for 192.168.3.35
+Host is up (3.0s latency).
+Skipping host 192.168.3.35 due to host timeout
+Nmap scan report for 192.168.3.36
+Host is up (3.0s latency).
+Skipping host 192.168.3.36 due to host timeout
+Nmap scan report for 192.168.3.37
+Host is up (3.0s latency).
+Skipping host 192.168.3.37 due to host timeout
+Nmap scan report for 192.168.3.38
+Host is up (3.0s latency).
+Skipping host 192.168.3.38 due to host timeout
+Nmap scan report for 192.168.3.39
+Host is up (3.0s latency).
+Skipping host 192.168.3.39 due to host timeout
+Nmap scan report for 192.168.3.40
+Host is up (3.0s latency).
+Skipping host 192.168.3.40 due to host timeout
+Nmap scan report for 192.168.3.41
+Host is up (3.0s latency).
+Skipping host 192.168.3.41 due to host timeout
+Nmap scan report for 192.168.3.42
+Host is up (3.0s latency).
+Skipping host 192.168.3.42 due to host timeout
+Nmap scan report for 192.168.3.43
+Host is up (3.0s latency).
+Skipping host 192.168.3.43 due to host timeout
+Nmap scan report for 192.168.3.44
+Host is up (3.0s latency).
+Skipping host 192.168.3.44 due to host timeout
+Nmap scan report for 192.168.3.45
+Host is up (3.0s latency).
+Skipping host 192.168.3.45 due to host timeout
+Nmap scan report for 192.168.3.46
+Host is up (3.0s latency).
+Skipping host 192.168.3.46 due to host timeout
+Nmap scan report for 192.168.3.47
+Host is up (3.0s latency).
+Skipping host 192.168.3.47 due to host timeout
+Nmap scan report for 192.168.3.48
+Host is up (3.0s latency).
+Skipping host 192.168.3.48 due to host timeout
+Nmap scan report for 192.168.3.49
+Host is up (3.0s latency).
+Skipping host 192.168.3.49 due to host timeout
+Nmap scan report for 192.168.3.50
+Host is up (3.0s latency).
+Skipping host 192.168.3.50 due to host timeout
+Nmap scan report for 192.168.3.51
+Host is up (3.0s latency).
+Skipping host 192.168.3.51 due to host timeout
+Nmap scan report for 192.168.3.52
+Host is up (3.0s latency).
+Skipping host 192.168.3.52 due to host timeout
+Nmap scan report for 192.168.3.53
+Host is up (3.0s latency).
+Skipping host 192.168.3.53 due to host timeout
+Nmap scan report for 192.168.3.54
+Host is up (3.0s latency).
+Skipping host 192.168.3.54 due to host timeout
+Nmap scan report for 192.168.3.55
+Host is up (3.0s latency).
+Skipping host 192.168.3.55 due to host timeout
+Nmap scan report for 192.168.3.56
+Host is up (3.0s latency).
+Skipping host 192.168.3.56 due to host timeout
+Nmap scan report for 192.168.3.57
+Host is up (3.0s latency).
+Skipping host 192.168.3.57 due to host timeout
+Nmap scan report for 192.168.3.58
+Host is up (2.8s latency).
+Skipping host 192.168.3.58 due to host timeout
+Nmap scan report for 192.168.3.59
+Host is up (3.0s latency).
+Skipping host 192.168.3.59 due to host timeout
+Nmap scan report for 192.168.3.60
+Host is up (3.0s latency).
+Skipping host 192.168.3.60 due to host timeout
+Nmap scan report for 192.168.3.61
+Host is up (3.0s latency).
+Skipping host 192.168.3.61 due to host timeout
+Nmap scan report for 192.168.3.62
+Host is up (3.0s latency).
+Skipping host 192.168.3.62 due to host timeout
+Nmap scan report for 192.168.3.63
+Host is up (3.0s latency).
+Skipping host 192.168.3.63 due to host timeout
+Nmap scan report for 192.168.3.64
+Host is up (3.0s latency).
+Skipping host 192.168.3.64 due to host timeout
+Nmap scan report for 192.168.3.65
+Host is up (3.0s latency).
+Skipping host 192.168.3.65 due to host timeout
+Nmap scan report for 192.168.3.66
+Host is up (3.0s latency).
+Skipping host 192.168.3.66 due to host timeout
+Nmap scan report for 192.168.3.67
+Host is up (3.0s latency).
+Skipping host 192.168.3.67 due to host timeout
+Nmap scan report for 192.168.3.68
+Host is up (3.0s latency).
+Skipping host 192.168.3.68 due to host timeout
+Nmap scan report for 192.168.3.69
+Host is up (3.0s latency).
+Skipping host 192.168.3.69 due to host timeout
+Nmap scan report for 192.168.3.70
+Host is up (2.9s latency).
+Skipping host 192.168.3.70 due to host timeout
+Nmap scan report for 192.168.3.71
+Host is up (3.0s latency).
+Skipping host 192.168.3.71 due to host timeout
+Nmap scan report for 192.168.3.72
+Host is up (3.0s latency).
+Skipping host 192.168.3.72 due to host timeout
+Nmap scan report for 192.168.3.73
+Host is up (3.0s latency).
+Skipping host 192.168.3.73 due to host timeout
+Nmap scan report for 192.168.3.74
+Host is up (3.0s latency).
+Skipping host 192.168.3.74 due to host timeout
+Nmap scan report for 192.168.3.75
+Host is up (3.0s latency).
+Skipping host 192.168.3.75 due to host timeout
+Nmap scan report for 192.168.3.76
+Host is up (3.0s latency).
+Skipping host 192.168.3.76 due to host timeout
+Nmap scan report for 192.168.3.77
+Host is up (3.0s latency).
+Skipping host 192.168.3.77 due to host timeout
+Nmap scan report for 192.168.3.78
+Host is up (3.0s latency).
+Skipping host 192.168.3.78 due to host timeout
+Nmap scan report for 192.168.3.79
+Host is up (3.0s latency).
+Skipping host 192.168.3.79 due to host timeout
+Nmap scan report for 192.168.3.80
+Host is up (3.0s latency).
+Skipping host 192.168.3.80 due to host timeout
+Nmap scan report for 192.168.3.81
+Host is up (3.0s latency).
+Skipping host 192.168.3.81 due to host timeout
+Nmap scan report for 192.168.3.82
+Host is up (3.0s latency).
+Skipping host 192.168.3.82 due to host timeout
+Nmap scan report for 192.168.3.83
+Host is up (3.0s latency).
+Skipping host 192.168.3.83 due to host timeout
+Nmap scan report for 192.168.3.84
+Host is up (3.0s latency).
+Skipping host 192.168.3.84 due to host timeout
+Nmap scan report for 192.168.3.85
+Host is up (3.0s latency).
+Skipping host 192.168.3.85 due to host timeout
+Nmap scan report for 192.168.3.86
+Host is up (3.0s latency).
+Skipping host 192.168.3.86 due to host timeout
+Nmap scan report for 192.168.3.87
+Host is up (3.0s latency).
+Skipping host 192.168.3.87 due to host timeout
+Nmap scan report for 192.168.3.88
+Host is up (3.0s latency).
+Skipping host 192.168.3.88 due to host timeout
+Nmap scan report for 192.168.3.89
+Host is up (3.0s latency).
+Skipping host 192.168.3.89 due to host timeout
+Nmap scan report for 192.168.3.90
+Host is up (3.0s latency).
+Skipping host 192.168.3.90 due to host timeout
+Nmap scan report for 192.168.3.91
+Host is up (3.0s latency).
+Skipping host 192.168.3.91 due to host timeout
+Nmap scan report for 192.168.3.92
+Host is up (3.0s latency).
+Skipping host 192.168.3.92 due to host timeout
+Nmap scan report for 192.168.3.93
+Host is up (3.0s latency).
+Skipping host 192.168.3.93 due to host timeout
+Nmap scan report for 192.168.3.94
+Host is up (3.0s latency).
+Skipping host 192.168.3.94 due to host timeout
+Nmap scan report for 192.168.3.95
+Host is up (3.0s latency).
+Skipping host 192.168.3.95 due to host timeout
+Nmap scan report for 192.168.3.96
+Host is up (3.0s latency).
+Skipping host 192.168.3.96 due to host timeout
+Nmap scan report for 192.168.3.97
+Host is up (3.0s latency).
+Skipping host 192.168.3.97 due to host timeout
+Nmap scan report for 192.168.3.98
+Host is up (3.0s latency).
+Skipping host 192.168.3.98 due to host timeout
+Nmap scan report for 192.168.3.99
+Host is up (3.0s latency).
+Skipping host 192.168.3.99 due to host timeout
+Nmap scan report for 192.168.3.100
+Host is up (0.0020s latency).
+Skipping host 192.168.3.100 due to host timeout
+Nmap scan report for 192.168.3.101
+Host is up (3.0s latency).
+
+PORT     STATE    SERVICE        VERSION
+80/tcp   filtered http
+88/tcp   filtered kerberos-sec
+443/tcp  filtered https
+5985/tcp filtered wsman
+5986/tcp filtered wsmans
+8000/tcp filtered http-alt
+8080/tcp filtered http-proxy
+8443/tcp filtered https-alt
+8888/tcp filtered sun-answerbook
+
+Nmap scan report for 192.168.3.102
+Host is up (3.0s latency).
+Skipping host 192.168.3.102 due to host timeout
+Nmap scan report for 192.168.3.103
+Host is up (3.0s latency).
+Skipping host 192.168.3.103 due to host timeout
+Nmap scan report for 192.168.3.104
+Host is up (3.0s latency).
+Skipping host 192.168.3.104 due to host timeout
+Nmap scan report for 192.168.3.105
+Host is up (3.0s latency).
+Skipping host 192.168.3.105 due to host timeout
+Nmap scan report for 192.168.3.106
+Host is up (3.0s latency).
+Skipping host 192.168.3.106 due to host timeout
+Nmap scan report for 192.168.3.107
+Host is up (3.0s latency).
+Skipping host 192.168.3.107 due to host timeout
+Nmap scan report for 192.168.3.108
+Host is up (3.0s latency).
+Skipping host 192.168.3.108 due to host timeout
+Nmap scan report for 192.168.3.109
+Host is up (3.0s latency).
+Skipping host 192.168.3.109 due to host timeout
+Nmap scan report for 192.168.3.110
+Host is up (3.0s latency).
+Skipping host 192.168.3.110 due to host timeout
+Nmap scan report for 192.168.3.111
+Host is up (3.0s latency).
+Skipping host 192.168.3.111 due to host timeout
+Nmap scan report for 192.168.3.112
+Host is up (3.0s latency).
+Skipping host 192.168.3.112 due to host timeout
+Nmap scan report for 192.168.3.113
+Host is up (3.0s latency).
+Skipping host 192.168.3.113 due to host timeout
+Nmap scan report for 192.168.3.114
+Host is up (3.0s latency).
+Skipping host 192.168.3.114 due to host timeout
+Nmap scan report for 192.168.3.115
+Host is up (3.1s latency).
+Skipping host 192.168.3.115 due to host timeout
+Nmap scan report for 192.168.3.116
+Host is up (3.0s latency).
+Skipping host 192.168.3.116 due to host timeout
+Nmap scan report for 192.168.3.117
+Host is up (0.63s latency).
+Skipping host 192.168.3.117 due to host timeout
+Nmap scan report for 192.168.3.118
+Host is up (3.0s latency).
+Skipping host 192.168.3.118 due to host timeout
+Nmap scan report for 192.168.3.119
+Host is up (3.0s latency).
+Skipping host 192.168.3.119 due to host timeout
+Nmap scan report for 192.168.3.120
+Host is up (3.0s latency).
+Skipping host 192.168.3.120 due to host timeout
+Nmap scan report for 192.168.3.121
+Host is up (3.0s latency).
+Skipping host 192.168.3.121 due to host timeout
+Nmap scan report for 192.168.3.122
+Host is up (3.0s latency).
+Skipping host 192.168.3.122 due to host timeout
+Nmap scan report for 192.168.3.123
+Host is up (3.0s latency).
+Skipping host 192.168.3.123 due to host timeout
+Nmap scan report for 192.168.3.124
+Host is up (3.0s latency).
+Skipping host 192.168.3.124 due to host timeout
+Nmap scan report for 192.168.3.125
+Host is up (3.0s latency).
+Skipping host 192.168.3.125 due to host timeout
+Nmap scan report for 192.168.3.126
+Host is up (3.0s latency).
+Skipping host 192.168.3.126 due to host timeout
+Nmap scan report for 192.168.3.127
+Host is up (3.0s latency).
+Skipping host 192.168.3.127 due to host timeout
+Nmap scan report for 192.168.3.128
+Host is up (3.0s latency).
+Skipping host 192.168.3.128 due to host timeout
+Nmap scan report for 192.168.3.129
+Host is up (3.0s latency).
+Skipping host 192.168.3.129 due to host timeout
+Nmap scan report for 192.168.3.130
+Host is up (3.0s latency).
+Skipping host 192.168.3.130 due to host timeout
+Nmap scan report for 192.168.3.131
+Host is up (3.0s latency).
+Skipping host 192.168.3.131 due to host timeout
+Nmap scan report for 192.168.3.132
+Host is up (3.0s latency).
+Skipping host 192.168.3.132 due to host timeout
+Nmap scan report for 192.168.3.133
+Host is up (3.0s latency).
+Skipping host 192.168.3.133 due to host timeout
+Nmap scan report for 192.168.3.134
+Host is up (3.0s latency).
+Skipping host 192.168.3.134 due to host timeout
+Nmap scan report for 192.168.3.135
+Host is up (3.0s latency).
+Skipping host 192.168.3.135 due to host timeout
+Nmap scan report for 192.168.3.136
+Host is up (3.0s latency).
+Skipping host 192.168.3.136 due to host timeout
+Nmap scan report for 192.168.3.137
+Host is up (3.0s latency).
+Skipping host 192.168.3.137 due to host timeout
+Nmap scan report for 192.168.3.138
+Host is up (3.0s latency).
+Skipping host 192.168.3.138 due to host timeout
+Nmap scan report for 192.168.3.139
+Host is up (3.0s latency).
+Skipping host 192.168.3.139 due to host timeout
+Nmap scan report for 192.168.3.140
+Host is up (3.0s latency).
+Skipping host 192.168.3.140 due to host timeout
+Nmap scan report for 192.168.3.141
+Host is up (3.0s latency).
+Skipping host 192.168.3.141 due to host timeout
+Nmap scan report for 192.168.3.142
+Host is up (3.0s latency).
+Skipping host 192.168.3.142 due to host timeout
+Nmap scan report for 192.168.3.143
+Host is up (3.0s latency).
+Skipping host 192.168.3.143 due to host timeout
+Nmap scan report for 192.168.3.144
+Host is up (3.0s latency).
+Skipping host 192.168.3.144 due to host timeout
+Nmap scan report for 192.168.3.145
+Host is up (3.0s latency).
+Skipping host 192.168.3.145 due to host timeout
+Nmap scan report for 192.168.3.146
+Host is up (3.0s latency).
+Skipping host 192.168.3.146 due to host timeout
+Nmap scan report for 192.168.3.147
+Host is up (3.0s latency).
+Skipping host 192.168.3.147 due to host timeout
+Nmap scan report for 192.168.3.148
+Host is up (3.0s latency).
+Skipping host 192.168.3.148 due to host timeout
+Nmap scan report for 192.168.3.149
+Host is up (3.0s latency).
+Skipping host 192.168.3.149 due to host timeout
+Nmap scan report for 192.168.3.150
+Host is up (3.0s latency).
+Skipping host 192.168.3.150 due to host timeout
+Nmap scan report for 192.168.3.151
+Host is up (3.0s latency).
+Skipping host 192.168.3.151 due to host timeout
+Nmap scan report for 192.168.3.152
+Host is up (0.0024s latency).
+Skipping host 192.168.3.152 due to host timeout
+Nmap scan report for 192.168.3.153
+Host is up (0.00s latency).
+Skipping host 192.168.3.153 due to host timeout
+Nmap scan report for 192.168.3.154
+Host is up (3.0s latency).
+Skipping host 192.168.3.154 due to host timeout
+Nmap scan report for 192.168.3.155
+Host is up.
+Skipping host 192.168.3.155 due to host timeout
+Nmap scan report for 192.168.3.156
+Host is up (3.0s latency).
+Skipping host 192.168.3.156 due to host timeout
+Nmap scan report for 192.168.3.157
+Host is up (0.017s latency).
+Skipping host 192.168.3.157 due to host timeout
+Nmap scan report for 192.168.3.158
+Host is up (0.16s latency).
+Skipping host 192.168.3.158 due to host timeout
+Nmap scan report for 192.168.3.159
+Host is up (3.0s latency).
+Skipping host 192.168.3.159 due to host timeout
+Nmap scan report for 192.168.3.160
+Host is up (3.0s latency).
+Skipping host 192.168.3.160 due to host timeout
+Nmap scan report for 192.168.3.161
+Host is up (3.0s latency).
+Skipping host 192.168.3.161 due to host timeout
+Nmap scan report for 192.168.3.162
+Host is up (3.0s latency).
+Skipping host 192.168.3.162 due to host timeout
+Nmap scan report for 192.168.3.163
+Host is up (3.0s latency).
+Skipping host 192.168.3.163 due to host timeout
+Nmap scan report for 192.168.3.164
+Host is up (3.0s latency).
+Skipping host 192.168.3.164 due to host timeout
+Nmap scan report for 192.168.3.165
+Host is up (3.0s latency).
+Skipping host 192.168.3.165 due to host timeout
+Nmap scan report for 192.168.3.166
+Host is up (3.0s latency).
+Skipping host 192.168.3.166 due to host timeout
+Nmap scan report for 192.168.3.167
+Host is up (2.8s latency).
+Skipping host 192.168.3.167 due to host timeout
+Nmap scan report for 192.168.3.168
+Host is up (3.0s latency).
+Skipping host 192.168.3.168 due to host timeout
+Nmap scan report for 192.168.3.169
+Host is up (3.0s latency).
+Skipping host 192.168.3.169 due to host timeout
+Nmap scan report for 192.168.3.170
+Host is up (3.0s latency).
+Skipping host 192.168.3.170 due to host timeout
+Nmap scan report for 192.168.3.171
+Host is up (3.0s latency).
+Skipping host 192.168.3.171 due to host timeout
+Nmap scan report for 192.168.3.172
+Host is up (3.0s latency).
+Skipping host 192.168.3.172 due to host timeout
+Nmap scan report for 192.168.3.173
+Host is up (3.0s latency).
+Skipping host 192.168.3.173 due to host timeout
+Nmap scan report for 192.168.3.174
+Host is up (3.0s latency).
+Skipping host 192.168.3.174 due to host timeout
+Nmap scan report for 192.168.3.175
+Host is up (3.0s latency).
+Skipping host 192.168.3.175 due to host timeout
+Nmap scan report for 192.168.3.176
+Host is up (3.0s latency).
+Skipping host 192.168.3.176 due to host timeout
+Nmap scan report for 192.168.3.177
+Host is up (3.0s latency).
+Skipping host 192.168.3.177 due to host timeout
+Nmap scan report for 192.168.3.178
+Host is up (3.0s latency).
+Skipping host 192.168.3.178 due to host timeout
+Nmap scan report for 192.168.3.179
+Host is up (3.0s latency).
+Skipping host 192.168.3.179 due to host timeout
+Nmap scan report for 192.168.3.180
+Host is up (3.0s latency).
+Skipping host 192.168.3.180 due to host timeout
+Nmap scan report for 192.168.3.181
+Host is up (3.0s latency).
+Skipping host 192.168.3.181 due to host timeout
+Nmap scan report for 192.168.3.182
+Host is up (3.0s latency).
+Skipping host 192.168.3.182 due to host timeout
+Nmap scan report for 192.168.3.183
+Host is up (3.0s latency).
+Skipping host 192.168.3.183 due to host timeout
+Nmap scan report for 192.168.3.184
+Host is up (3.0s latency).
+Skipping host 192.168.3.184 due to host timeout
+Nmap scan report for 192.168.3.185
+Host is up (3.0s latency).
+Skipping host 192.168.3.185 due to host timeout
+Nmap scan report for 192.168.3.186
+Host is up (3.0s latency).
+Skipping host 192.168.3.186 due to host timeout
+Nmap scan report for 192.168.3.187
+Host is up (3.0s latency).
+Skipping host 192.168.3.187 due to host timeout
+Nmap scan report for 192.168.3.188
+Host is up (3.0s latency).
+Skipping host 192.168.3.188 due to host timeout
+Nmap scan report for 192.168.3.189
+Host is up (3.0s latency).
+Skipping host 192.168.3.189 due to host timeout
+Nmap scan report for 192.168.3.190
+Host is up (3.0s latency).
+Skipping host 192.168.3.190 due to host timeout
+Nmap scan report for 192.168.3.191
+Host is up (3.0s latency).
+Skipping host 192.168.3.191 due to host timeout
+Nmap scan report for 192.168.3.192
+Host is up (3.0s latency).
+Skipping host 192.168.3.192 due to host timeout
+Nmap scan report for 192.168.3.193
+Host is up (3.0s latency).
+Skipping host 192.168.3.193 due to host timeout
+Nmap scan report for 192.168.3.194
+Host is up (3.0s latency).
+Skipping host 192.168.3.194 due to host timeout
+Nmap scan report for 192.168.3.195
+Host is up (3.0s latency).
+Skipping host 192.168.3.195 due to host timeout
+Nmap scan report for 192.168.3.196
+Host is up (3.0s latency).
+Skipping host 192.168.3.196 due to host timeout
+Nmap scan report for 192.168.3.197
+Host is up (3.0s latency).
+Skipping host 192.168.3.197 due to host timeout
+Nmap scan report for 192.168.3.198
+Host is up (3.0s latency).
+Skipping host 192.168.3.198 due to host timeout
+Nmap scan report for 192.168.3.199
+Host is up (3.0s latency).
+Skipping host 192.168.3.199 due to host timeout
+Nmap scan report for 192.168.3.200
+Host is up (3.0s latency).
+Skipping host 192.168.3.200 due to host timeout
+Nmap scan report for 192.168.3.201
+Host is up (3.0s latency).
+Skipping host 192.168.3.201 due to host timeout
+Nmap scan report for 192.168.3.202
+Host is up (3.0s latency).
+Skipping host 192.168.3.202 due to host timeout
+Nmap scan report for 192.168.3.203
+Host is up (3.0s latency).
+Skipping host 192.168.3.203 due to host timeout
+Nmap scan report for 192.168.3.204
+Host is up (3.0s latency).
+Skipping host 192.168.3.204 due to host timeout
+Nmap scan report for 192.168.3.205
+Host is up (3.0s latency).
+Skipping host 192.168.3.205 due to host timeout
+Nmap scan report for 192.168.3.206
+Host is up (3.0s latency).
+Skipping host 192.168.3.206 due to host timeout
+Nmap scan report for 192.168.3.207
+Host is up (3.0s latency).
+Skipping host 192.168.3.207 due to host timeout
+Nmap scan report for 192.168.3.208
+Host is up (3.0s latency).
+
+PORT     STATE    SERVICE        VERSION
+80/tcp   filtered http
+88/tcp   filtered kerberos-sec
+443/tcp  filtered https
+5985/tcp filtered wsman
+5986/tcp filtered wsmans
+8000/tcp filtered http-alt
+8080/tcp filtered http-proxy
+8443/tcp filtered https-alt
+8888/tcp filtered sun-answerbook
+
+Nmap scan report for 192.168.3.209
+Host is up (3.0s latency).
+Skipping host 192.168.3.209 due to host timeout
+Nmap scan report for 192.168.3.210
+Host is up (3.0s latency).
+Skipping host 192.168.3.210 due to host timeout
+Nmap scan report for 192.168.3.211
+Host is up (3.0s latency).
+Skipping host 192.168.3.211 due to host timeout
+Nmap scan report for 192.168.3.212
+Host is up (3.0s latency).
+Skipping host 192.168.3.212 due to host timeout
+Nmap scan report for 192.168.3.213
+Host is up (3.0s latency).
+
+PORT     STATE    SERVICE        VERSION
+80/tcp   filtered http
+88/tcp   filtered kerberos-sec
+443/tcp  filtered https
+5985/tcp filtered wsman
+5986/tcp filtered wsmans
+8000/tcp filtered http-alt
+8080/tcp filtered http-proxy
+8443/tcp filtered https-alt
+8888/tcp filtered sun-answerbook
+
+Nmap scan report for 192.168.3.214
+Host is up (3.0s latency).
+Skipping host 192.168.3.214 due to host timeout
+Nmap scan report for 192.168.3.215
+Host is up (3.0s latency).
+Skipping host 192.168.3.215 due to host timeout
+Nmap scan report for 192.168.3.216
+Host is up (3.0s latency).
+Skipping host 192.168.3.216 due to host timeout
+Nmap scan report for 192.168.3.217
+Host is up (3.0s latency).
+Skipping host 192.168.3.217 due to host timeout
+Nmap scan report for 192.168.3.218
+Host is up (3.0s latency).
+Skipping host 192.168.3.218 due to host timeout
+Nmap scan report for 192.168.3.219
+Host is up (3.0s latency).
+Skipping host 192.168.3.219 due to host timeout
+Nmap scan report for 192.168.3.220
+Host is up (3.0s latency).
+Skipping host 192.168.3.220 due to host timeout
+Nmap scan report for 192.168.3.221
+Host is up (3.0s latency).
+Skipping host 192.168.3.221 due to host timeout
+Nmap scan report for 192.168.3.222
+Host is up (3.0s latency).
+Skipping host 192.168.3.222 due to host timeout
+Nmap scan report for 192.168.3.223
+Host is up (3.0s latency).
+Skipping host 192.168.3.223 due to host timeout
+Nmap scan report for 192.168.3.224
+Host is up (3.0s latency).
+Skipping host 192.168.3.224 due to host timeout
+Nmap scan report for 192.168.3.225
+Host is up (3.0s latency).
+Skipping host 192.168.3.225 due to host timeout
+Nmap scan report for 192.168.3.226
+Host is up (3.0s latency).
+Skipping host 192.168.3.226 due to host timeout
+Nmap scan report for 192.168.3.227
+Host is up (0.98s latency).
+Skipping host 192.168.3.227 due to host timeout
+Nmap scan report for 192.168.3.228
+Host is up.
+Skipping host 192.168.3.228 due to host timeout
+Nmap scan report for 192.168.3.229
+Host is up.
+Skipping host 192.168.3.229 due to host timeout
+Nmap scan report for 192.168.3.230
+Host is up (0.50s latency).
+Skipping host 192.168.3.230 due to host timeout
+Nmap scan report for 192.168.3.231
+Host is up (3.0s latency).
+
+PORT     STATE    SERVICE        VERSION
+80/tcp   filtered http
+88/tcp   filtered kerberos-sec
+443/tcp  filtered https
+5985/tcp filtered wsman
+5986/tcp filtered wsmans
+8000/tcp filtered http-alt
+8080/tcp filtered http-proxy
+8443/tcp filtered https-alt
+8888/tcp filtered sun-answerbook
+
+Nmap scan report for 192.168.3.232
+Host is up (3.0s latency).
+Skipping host 192.168.3.232 due to host timeout
+Nmap scan report for 192.168.3.233
+Host is up (3.0s latency).
+Skipping host 192.168.3.233 due to host timeout
+Nmap scan report for 192.168.3.234
+Host is up (0.98s latency).
+Skipping host 192.168.3.234 due to host timeout
+Nmap scan report for 192.168.3.235
+Host is up.
+Skipping host 192.168.3.235 due to host timeout
+Nmap scan report for 192.168.3.236
+Host is up (0.98s latency).
+Skipping host 192.168.3.236 due to host timeout
+Nmap scan report for 192.168.3.237
+Host is up (1.5s latency).
+Skipping host 192.168.3.237 due to host timeout
+Nmap scan report for 192.168.3.238
+Host is up (1.5s latency).
+Skipping host 192.168.3.238 due to host timeout
+Nmap scan report for 192.168.3.239
+Host is up (3.0s latency).
+Skipping host 192.168.3.239 due to host timeout
+Nmap scan report for 192.168.3.240
+Host is up (3.0s latency).
+Skipping host 192.168.3.240 due to host timeout
+Nmap scan report for 192.168.3.241
+Host is up (3.0s latency).
+Skipping host 192.168.3.241 due to host timeout
+Nmap scan report for 192.168.3.242
+Host is up.
+Skipping host 192.168.3.242 due to host timeout
+Nmap scan report for 192.168.3.243
+Host is up (0.012s latency).
+Skipping host 192.168.3.243 due to host timeout
+Nmap scan report for 192.168.3.244
+Host is up (3.0s latency).
+Skipping host 192.168.3.244 due to host timeout
+Nmap scan report for 192.168.3.245
+Host is up.
+Skipping host 192.168.3.245 due to host timeout
+Nmap scan report for 192.168.3.246
+Host is up (1.2s latency).
+Skipping host 192.168.3.246 due to host timeout
+Nmap scan report for 192.168.3.247
+Host is up (3.0s latency).
+Skipping host 192.168.3.247 due to host timeout
+Nmap scan report for 192.168.3.248
+Host is up (3.0s latency).
+Skipping host 192.168.3.248 due to host timeout
+Nmap scan report for 192.168.3.249
+Host is up.
+Skipping host 192.168.3.249 due to host timeout
+Nmap scan report for 192.168.3.250
+Host is up (3.0s latency).
+Skipping host 192.168.3.250 due to host timeout
+Nmap scan report for 192.168.3.251
+Host is up (3.0s latency).
+Skipping host 192.168.3.251 due to host timeout
+Nmap scan report for 192.168.3.252
+Host is up (0.79s latency).
+Skipping host 192.168.3.252 due to host timeout
+Nmap scan report for 192.168.3.253
+Host is up (1.2s latency).
+Skipping host 192.168.3.253 due to host timeout
+Nmap scan report for 192.168.3.254
+Host is up (3.0s latency).
+Skipping host 192.168.3.254 due to host timeout
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Fri Dec 18 09:46:01 2026 -- 254 IP addresses (254 hosts up) scanned in 1429.45 seconds

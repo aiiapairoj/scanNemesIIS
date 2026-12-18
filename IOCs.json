@@ -1,0 +1,13 @@
+{
+ "asOf": "2026-12-15",
+ "source": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+ "sha256": [
+  "3915ffe2f8f9bf922b3c2932bc36567d3502eb3d4ea39c6227ebb178715e5647",
+  "9a58148e4e1c76300bfb963558d0c8a66bee0a7f8a724ec91b6b3b05c0081b83",
+  "02c28d2dc4913434607a15947b93dc7c6185f7009f190bac8fc648e2d681fd41",
+  "31ded54b265bfca16fcf092de87066e39c57c492a80ad967b5d4cc21998c7ac3"
+ ],
+ "domains": ["i.jiancai008.com","i.zhzy999.net","x.trustx.cc","i.vietnam852.com","site.jiancai008.com"],
+ "ips": ["103.169.206.73","177.104.169.18"],
+ "candidateNames": ["iis.exe","iisadmin.exe.exe","sihosts.exe"]
+}

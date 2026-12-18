@@ -1,0 +1,54 @@
+﻿{
+    "SchemaVersion":  1,
+    "CVE":  "CVE-2026-142748",
+    "Computer":  "NB-PAIROJ",
+    "IPs":  [
+                "192.168.3.29",
+                "192.168.3.153"
+            ],
+    "CollectedAt":  "2026-12-18T09:52:41.6297853+07:00",
+    "OS":  "Microsoft Windows 11 Pro",
+    "OSBuild":  "26200",
+    "IIS":  "Installed",
+    "IISVersion":  "Version 10.0",
+    "ASPNET":  "Classic ASP.NET candidate",
+    "AppPools":  [
+                     ".NET v4.5:v4.0",
+                     ".NET v4.5 Classic:v4.0",
+                     "DefaultAppPool:v4.0",
+                     "KiwiAppPool:v4.0"
+                 ],
+    "Bindings":  [
+                     "http *:808:",
+                     "https :443:"
+                 ],
+    "Net35":  "Installed",
+    "Net4":  "4.8.1",
+    "Release":  533509,
+    "ExpectedKB":  [
+
+                   ],
+    "InstalledKB":  [
+
+                    ],
+    "PatchStatus":  "Unknown - OS or IIS state outside matrix",
+    "QFEInventory":  true,
+    "CBSInventory":  true,
+    "LastBoot":  "2026-12-18T06:35:54.6792220+07:00",
+    "RebootStatus":  "Unknown",
+    "PendingReboot":  "Not detected",
+    "IOCStatus":  "No match in limited checks",
+    "IOCHits":  [
+
+                ],
+    "Coverage":  [
+                     "DNS cache snapshot",
+                     "TCP connection snapshot",
+                     "Running processes (snapshot)",
+                     "Known-name targeted SHA256 checks; not a disk scan"
+                 ],
+    "Limitations":  [
+                        "Historical Sysmon not requested; review EDR/SIEM and IIS/WAF logs separately"
+                    ],
+    "RiskLevel":  "HIGH"
+}
